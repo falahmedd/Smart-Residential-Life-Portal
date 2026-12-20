@@ -21,7 +21,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Then open http://localhost:8501 in your browser.
 The database `residential_life.db` is created automatically with sample data if it is missing.
 
 ## 3. Demo accounts
